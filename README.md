@@ -8,6 +8,8 @@
 
 I study AI and Intelligent Systems at Horus University in Egypt (GPA 3.78, first in my department twice). I build ML projects, backend APIs, and web or mobile apps that ship.
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" /><img src="./assets/divider-dark.svg" width="100%" alt="" /></picture>
+
 ### Projects
 
 | Project | Summary | Links |
@@ -21,6 +23,8 @@ I study AI and Intelligent Systems at Horus University in Egypt (GPA 3.78, first
 | **CPU&nbsp;Scheduler** | Five OS scheduling algorithms with Gantt charts (Spring Boot, Docker). | [Code](https://github.com/AlaaZaitoon/cpu-scheduler)&nbsp;/&nbsp;[Live](https://cpu-scheduler-de72.onrender.com/) |
 
 <sub>Also: [ai-foundations](https://github.com/AlaaZaitoon/ai-foundations) (Python, NumPy, Pandas notes) and [flutter-news-app](https://github.com/AlaaZaitoon/flutter-news-app) (ITI Flutter exercise).</sub>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" /><img src="./assets/divider-dark.svg" width="100%" alt="" /></picture>
 
 ### Honors
 
@@ -48,6 +52,8 @@ I study AI and Intelligent Systems at Horus University in Egypt (GPA 3.78, first
 **Horus University, Faculty of AI** · B.Sc. Intelligent Systems, Egypt<br />
 GPA 3.78 / 4.00 · 68 / 134 credits completed
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" /><img src="./assets/divider-dark.svg" width="100%" alt="" /></picture>
+
 ### Activity
 
 <div align="center">
@@ -55,5 +61,11 @@ GPA 3.78 / 4.00 · 68 / 134 credits completed
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
     <img src="./assets/stats-dark.svg" width="880" alt="GitHub Activity" />
+  </picture>
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg" />
+    <img src="./assets/snake-dark.svg" width="880" alt="Contribution Snake" />
   </picture>
 </div>
