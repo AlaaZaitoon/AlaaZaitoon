@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="18" viewBox="0 0 880 18" role="presentation">
+  <line x1="0" y1="9" x2="424" y2="9" stroke="#c9cfc0" stroke-width="1"/>
+  <polygon points="440,3 446,9 440,15 434,9" fill="none" stroke="#3e6249" stroke-width="1.4"/>
+  <line x1="456" y1="9" x2="880" y2="9" stroke="#c9cfc0" stroke-width="1"/>
+</svg>
