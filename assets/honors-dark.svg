@@ -1,31 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="122" viewBox="0 0 880 122" role="img" aria-label="Honors and Training Highlights">
-  <rect x="0.75" y="0.75" width="878.5" height="120.5" rx="14" fill="#22201e" stroke="#3f463d" stroke-width="1"/>
-  <g transform="translate(18, 18)">
-    <rect x="0" y="0" width="201" height="86" rx="11" fill="#2e2a26" stroke="#5e5035" stroke-width="1"/>
-    <rect x="0" y="14" width="3" height="58" rx="1.5" fill="#dfc08a"/>
-    <text x="14" y="26" fill="#dfc08a" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" letter-spacing="1.1">JUL 2026</text>
-    <text x="14" y="48" fill="#f5f5dc" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">#1 in Department &#x2014; Year 2</text>
-    <text x="14" y="68" fill="#b5a695" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.8">Horus University &#xB7; Intelligent Systems</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="114" viewBox="0 0 880 114" role="img" aria-label="Honors and Training">
+  <rect x="0.75" y="0.75" width="878.5" height="112.5" rx="14" fill="#22201e" stroke="#3f463d" stroke-width="1"/>
+  <g transform="translate(18, 16)">
+    <rect x="0" y="0" width="201" height="82" rx="11" fill="#2e2a26" stroke="#5e5035" stroke-width="1"/>
+    <rect x="0" y="14" width="3" height="54" rx="1.5" fill="#dfc08a"/>
+    <text x="16" y="26" fill="#dfc08a" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="700" letter-spacing="1.0">JUL 2026</text>
+    <text x="16" y="47" fill="#f5f5dc" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">#1 in Department</text>
+    <text x="16" y="65" fill="#b5a695" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11">Year 2 &#xB7; Horus Univ.</text>
   </g>
-  <g transform="translate(231, 18)">
-    <rect x="0" y="0" width="201" height="86" rx="11" fill="#2e2a26" stroke="#3f463d" stroke-width="1"/>
-    <rect x="0" y="14" width="3" height="58" rx="1.5" fill="#84a98c"/>
-    <text x="14" y="26" fill="#84a98c" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" letter-spacing="1.1">AUG 2026</text>
-    <text x="14" y="48" fill="#f5f5dc" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">ITI Summer Training</text>
-    <text x="14" y="68" fill="#b5a695" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.8">Flutter, Dart, Firebase &amp; GenAI</text>
+  <g transform="translate(231, 16)">
+    <rect x="0" y="0" width="201" height="82" rx="11" fill="#2e2a26" stroke="#3f463d" stroke-width="1"/>
+    <rect x="0" y="14" width="3" height="54" rx="1.5" fill="#84a98c"/>
+    <text x="16" y="26" fill="#84a98c" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="700" letter-spacing="1.0">AUG 2026</text>
+    <text x="16" y="47" fill="#f5f5dc" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">ITI Training</text>
+    <text x="16" y="65" fill="#b5a695" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11">Flutter, Firebase &amp; GenAI</text>
   </g>
-  <g transform="translate(444, 18)">
-    <rect x="0" y="0" width="201" height="86" rx="11" fill="#2e2a26" stroke="#5e5035" stroke-width="1"/>
-    <rect x="0" y="14" width="3" height="58" rx="1.5" fill="#dfc08a"/>
-    <text x="14" y="26" fill="#dfc08a" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" letter-spacing="1.1">JUL 2025</text>
-    <text x="14" y="48" fill="#f5f5dc" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">#1 in Department &#x2014; Year 1</text>
-    <text x="14" y="68" fill="#b5a695" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.8">Horus University &#xB7; Intelligent Systems</text>
+  <g transform="translate(444, 16)">
+    <rect x="0" y="0" width="201" height="82" rx="11" fill="#2e2a26" stroke="#5e5035" stroke-width="1"/>
+    <rect x="0" y="14" width="3" height="54" rx="1.5" fill="#dfc08a"/>
+    <text x="16" y="26" fill="#dfc08a" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="700" letter-spacing="1.0">JUL 2025</text>
+    <text x="16" y="47" fill="#f5f5dc" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">#1 in Department</text>
+    <text x="16" y="65" fill="#b5a695" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11">Year 1 &#xB7; Horus Univ.</text>
   </g>
-  <g transform="translate(657, 18)">
-    <rect x="0" y="0" width="201" height="86" rx="11" fill="#2e2a26" stroke="#3f463d" stroke-width="1"/>
-    <rect x="0" y="14" width="3" height="58" rx="1.5" fill="#a2ad91"/>
-    <text x="14" y="26" fill="#a2ad91" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10.5" font-weight="700" letter-spacing="1.1">OCT 2024</text>
-    <text x="14" y="48" fill="#f5f5dc" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">BEDO Technical Visit</text>
-    <text x="14" y="68" fill="#b5a695" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.8">Robotics &amp; Modern Tech Readiness</text>
+  <g transform="translate(657, 16)">
+    <rect x="0" y="0" width="201" height="82" rx="11" fill="#2e2a26" stroke="#3f463d" stroke-width="1"/>
+    <rect x="0" y="14" width="3" height="54" rx="1.5" fill="#a2ad91"/>
+    <text x="16" y="26" fill="#a2ad91" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="700" letter-spacing="1.0">OCT 2024</text>
+    <text x="16" y="47" fill="#f5f5dc" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">BEDO Tech Visit</text>
+    <text x="16" y="65" fill="#b5a695" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11">Robotics &amp; industry</text>
   </g>
 </svg>
