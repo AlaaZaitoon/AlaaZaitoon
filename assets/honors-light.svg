@@ -1,29 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="114" viewBox="0 0 880 114" role="img" aria-label="Honors and Training">
   <rect x="0.75" y="0.75" width="878.5" height="112.5" rx="14" fill="#f3ebd9" stroke="#c9cfc0" stroke-width="1"/>
   <g transform="translate(18, 16)">
-    <rect x="0" y="0" width="201" height="82" rx="11" fill="#faf6ee" stroke="#cbb68a" stroke-width="1"/>
-    <rect x="0" y="14" width="3" height="54" rx="1.5" fill="#8c6422"/>
+    <rect x="0" y="0" width="201" height="82" rx="11" fill="#faf6ee" stroke="#cbb68a" stroke-width="1">
+      <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="4.4s" begin="0.0s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="0" y="14" width="3" height="54" rx="1.5" fill="#8c6422">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="4.4s" begin="0.0s" repeatCount="indefinite"/>
+    </rect>
     <text x="16" y="26" fill="#8c6422" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="700" letter-spacing="1.0">JUL 2026</text>
     <text x="16" y="47" fill="#3d2314" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">#1 in Department</text>
     <text x="16" y="65" fill="#6b5747" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11">Year 2 &#xB7; Horus Univ.</text>
   </g>
   <g transform="translate(231, 16)">
-    <rect x="0" y="0" width="201" height="82" rx="11" fill="#faf6ee" stroke="#c9cfc0" stroke-width="1"/>
-    <rect x="0" y="14" width="3" height="54" rx="1.5" fill="#3e6249"/>
+    <rect x="0" y="0" width="201" height="82" rx="11" fill="#faf6ee" stroke="#c9cfc0" stroke-width="1">
+      <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="4.4s" begin="1.1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="0" y="14" width="3" height="54" rx="1.5" fill="#3e6249">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="4.4s" begin="1.1s" repeatCount="indefinite"/>
+    </rect>
     <text x="16" y="26" fill="#3e6249" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="700" letter-spacing="1.0">AUG 2026</text>
     <text x="16" y="47" fill="#3d2314" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">ITI Training</text>
     <text x="16" y="65" fill="#6b5747" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11">Flutter, Firebase &amp; GenAI</text>
   </g>
   <g transform="translate(444, 16)">
-    <rect x="0" y="0" width="201" height="82" rx="11" fill="#faf6ee" stroke="#cbb68a" stroke-width="1"/>
-    <rect x="0" y="14" width="3" height="54" rx="1.5" fill="#8c6422"/>
+    <rect x="0" y="0" width="201" height="82" rx="11" fill="#faf6ee" stroke="#cbb68a" stroke-width="1">
+      <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="4.4s" begin="2.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="0" y="14" width="3" height="54" rx="1.5" fill="#8c6422">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="4.4s" begin="2.2s" repeatCount="indefinite"/>
+    </rect>
     <text x="16" y="26" fill="#8c6422" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="700" letter-spacing="1.0">JUL 2025</text>
     <text x="16" y="47" fill="#3d2314" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">#1 in Department</text>
     <text x="16" y="65" fill="#6b5747" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11">Year 1 &#xB7; Horus Univ.</text>
   </g>
   <g transform="translate(657, 16)">
-    <rect x="0" y="0" width="201" height="82" rx="11" fill="#faf6ee" stroke="#c9cfc0" stroke-width="1"/>
-    <rect x="0" y="14" width="3" height="54" rx="1.5" fill="#5b7352"/>
+    <rect x="0" y="0" width="201" height="82" rx="11" fill="#faf6ee" stroke="#c9cfc0" stroke-width="1">
+      <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="4.4s" begin="3.3s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="0" y="14" width="3" height="54" rx="1.5" fill="#5b7352">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="4.4s" begin="3.3s" repeatCount="indefinite"/>
+    </rect>
     <text x="16" y="26" fill="#5b7352" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="10" font-weight="700" letter-spacing="1.0">OCT 2024</text>
     <text x="16" y="47" fill="#3d2314" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">BEDO Tech Visit</text>
     <text x="16" y="65" fill="#6b5747" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11">Robotics &amp; industry</text>
