@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="18" viewBox="0 0 880 18" role="presentation">
-  <line x1="0" y1="9" x2="424" y2="9" stroke="#3f463d" stroke-width="1"/>
-  <polygon points="440,3 446,9 440,15 434,9" fill="none" stroke="#84a98c" stroke-width="1.4"/>
-  <line x1="456" y1="9" x2="880" y2="9" stroke="#3f463d" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="16" viewBox="0 0 880 16" role="presentation">
+  <line x1="0" y1="8" x2="426" y2="8" stroke="#3f463d" stroke-width="1"/>
+  <polygon points="440,3 445,8 440,13 435,8" fill="none" stroke="#84a98c" stroke-width="1.3"/>
+  <line x1="454" y1="8" x2="880" y2="8" stroke="#3f463d" stroke-width="1"/>
 </svg>
