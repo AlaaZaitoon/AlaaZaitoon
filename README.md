@@ -12,13 +12,13 @@ I study AI and Intelligent Systems at Horus University in Egypt (GPA 3.78, first
 
 | Project | Summary | Links |
 | :--- | :--- | :--- |
-| **AegisChurn** | Churn model benchmark on 20,127 bank accounts (0.87 EU, 0.99 US AUC) with FastAPI and Three.js. | [Code](https://github.com/AlaaZaitoon/aegischurn) / [Live](https://aegischurn-hue.vercel.app) |
-| **SkyNetix** | 15 drone-fleet algorithm tasks in Python with a Next.js step-by-step visualizer and A4 report. | [Code](https://github.com/AlaaZaitoon/skynetix) / [Live](https://skynetix-hue.vercel.app) |
-| **CourseHub** | Learning platform with 4-role RBAC, 8 Postgres tables on Supabase RLS, quizzes, and certificates. | [Code](https://github.com/AlaaZaitoon/coursehub) / [Live](https://coursehub-hue.vercel.app) |
-| **SwiftShop** | Flutter shopping app with Firebase Auth, Firestore live cart and orders, deployed on Vercel. | [Code](https://github.com/AlaaZaitoon/swiftshop) / [Live](https://swiftshop-ecommerce-app.vercel.app) |
-| **Smart Regression** | Linear regression dashboard with ANOVA, t-tests, ECharts plots, and PDF reports (FastAPI, Next.js). | [Code](https://github.com/AlaaZaitoon/smart-regression) / [Live](https://modern-regression-project.vercel.app) |
-| **Numerical Lab** | Seven numerical methods from scratch in Python and Streamlit with Plotly plots and LaTeX steps. | [Code](https://github.com/AlaaZaitoon/numerical-lab) / [Live](https://hue-numerical-methods.streamlit.app) |
-| **CPU Scheduler** | Five OS scheduling algorithms with Gantt charts in Java Spring Boot and Docker. | [Code](https://github.com/AlaaZaitoon/cpu-scheduler) / [Live](https://cpu-scheduler-de72.onrender.com/) |
+| **AegisChurn** | Churn benchmark, 20,127 accounts (0.87 / 0.99 AUC), FastAPI, Three.js. | [Code](https://github.com/AlaaZaitoon/aegischurn)&nbsp;/&nbsp;[Live](https://aegischurn-hue.vercel.app) |
+| **SkyNetix** | 15 drone-fleet algorithm tasks in Python with a Next.js visualizer. | [Code](https://github.com/AlaaZaitoon/skynetix)&nbsp;/&nbsp;[Live](https://skynetix-hue.vercel.app) |
+| **CourseHub** | Learning platform: 4-role RBAC, 8 Postgres tables (RLS), quizzes. | [Code](https://github.com/AlaaZaitoon/coursehub)&nbsp;/&nbsp;[Live](https://coursehub-hue.vercel.app) |
+| **SwiftShop** | Flutter shopping app, Firebase Auth, live Firestore, Vercel CI/CD. | [Code](https://github.com/AlaaZaitoon/swiftshop)&nbsp;/&nbsp;[Live](https://swiftshop-ecommerce-app.vercel.app) |
+| **Smart&nbsp;Regression** | OLS regression dashboard: ANOVA, ECharts plots, PDF export. | [Code](https://github.com/AlaaZaitoon/smart-regression)&nbsp;/&nbsp;[Live](https://modern-regression-project.vercel.app) |
+| **Numerical&nbsp;Lab** | Seven numerical methods in Python, Streamlit, Plotly, and LaTeX. | [Code](https://github.com/AlaaZaitoon/numerical-lab)&nbsp;/&nbsp;[Live](https://hue-numerical-methods.streamlit.app) |
+| **CPU&nbsp;Scheduler** | Five OS scheduling algorithms with Gantt charts (Spring Boot, Docker). | [Code](https://github.com/AlaaZaitoon/cpu-scheduler)&nbsp;/&nbsp;[Live](https://cpu-scheduler-de72.onrender.com/) |
 
 <sub>Also: [ai-foundations](https://github.com/AlaaZaitoon/ai-foundations) (Python, NumPy, Pandas notes) and [flutter-news-app](https://github.com/AlaaZaitoon/flutter-news-app) (ITI Flutter exercise).</sub>
 
@@ -45,7 +45,7 @@ I study AI and Intelligent Systems at Horus University in Egypt (GPA 3.78, first
 
 ### Education
 
-**Horus University, Faculty of AI** · B.Sc. Intelligent Systems, Egypt
+**Horus University, Faculty of AI** · B.Sc. Intelligent Systems, Egypt<br />
 GPA 3.78 / 4.00 · 68 / 134 credits completed
 
 ### Activity
