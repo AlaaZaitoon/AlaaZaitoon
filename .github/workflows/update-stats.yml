@@ -1,4 +1,4 @@
-name: Update Profile Stats SVG
+name: Update Profile Stats & Snake SVGs
 
 on:
   schedule:
@@ -20,20 +20,28 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate dual-theme stats SVGs
+      - name: Generate animated stats SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_PROFILE_USER: AlaaZaitoon
         run: python scripts/generate_stats_svg.py
 
-      - name: Commit updated stats SVGs if changed
+      - name: Generate portfolio-themed contribution snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: AlaaZaitoon
+          outputs: |
+            assets/snake-dark.svg?palette=github-dark&color_snake=#dfc08a&color_dots=#2e2a26,#3d5243,#52795d,#84a98c,#a8c9af
+            assets/snake-light.svg?palette=github-light&color_snake=#8c6422&color_dots=#ebe2ce,#c4d6c8,#84a98c,#52795d,#3e6249
+
+      - name: Commit updated SVGs if changed
         run: |
-          if git diff --quiet assets/stats-dark.svg assets/stats-light.svg; then
-            echo "No stats changes to commit."
+          if git diff --quiet assets/stats-dark.svg assets/stats-light.svg assets/snake-dark.svg assets/snake-light.svg && [ -z "$(git ls-files --others --exclude-standard assets/snake-*.svg)" ]; then
+            echo "No SVG changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats-dark.svg assets/stats-light.svg
-          git commit -m "chore: refresh self-hosted GitHub stats SVGs"
+          git add assets/stats-dark.svg assets/stats-light.svg assets/snake-dark.svg assets/snake-light.svg
+          git commit -m "chore: refresh animated stats and snake SVGs"
           git push
