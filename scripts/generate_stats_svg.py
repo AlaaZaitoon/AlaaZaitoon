@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate self-hosted dual-theme GitHub stats SVGs via GitHub GraphQL/REST API."""
+"""Generate animated self-hosted dual-theme GitHub stats SVGs via GitHub API."""
 
 from __future__ import annotations
 
@@ -28,6 +28,7 @@ THEMES = {
         "gold": "#dfc08a",
         "border": "#3f463d",
         "track": "#3a352f",
+        "sheen": "#ffffff",
         "palette": ["#84a98c", "#d2b48c", "#dfc08a", "#c89c8c", "#a2ad91", "#b58a6f"],
     },
     "light": {
@@ -41,6 +42,7 @@ THEMES = {
         "gold": "#8c6422",
         "border": "#c9cfc0",
         "track": "#dfd5c3",
+        "sheen": "#ffffff",
         "palette": ["#3e6249", "#6f4e37", "#8c6422", "#a97968", "#5b7352", "#8a5a3c"],
     },
 }
@@ -50,14 +52,10 @@ FONT_MONO = "'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospa
 
 
 def api_get(url: str) -> dict | list:
-    headers = {
-        "Accept": "application/vnd.github+json",
-        "User-Agent": "alaazaitoon-profile-stats",
-    }
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "alaazaitoon-profile-stats"}
     if TOKEN:
         headers["Authorization"] = f"Bearer {TOKEN}"
-    req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=20) as resp:
+    with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=20) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
 
@@ -142,8 +140,11 @@ def render_svg(mode: str, t: dict, m: dict) -> str:
     stat_boxes = []
     for i, (label, val, color) in enumerate(stats):
         x = 24 + i * 211
+        delay = i * 0.9
         stat_boxes.append(f'''  <g transform="translate({x}, 48)">
-    <rect x="0" y="0" width="199" height="60" rx="10" fill="{t['card']}" stroke="{t['border']}" stroke-width="1"/>
+    <rect x="0" y="0" width="199" height="60" rx="10" fill="{t['card']}" stroke="{t['border']}" stroke-width="1">
+      <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="4.2s" begin="{delay:.1f}s" repeatCount="indefinite"/>
+    </rect>
     <text x="14" y="22" fill="{t['muted']}" font-family="{FONT_MONO}" font-size="9.5" letter-spacing="1.0">{label}</text>
     <text x="14" y="47" fill="{color}" font-family="{FONT_SANS}" font-size="22" font-weight="700">{val}</text>
   </g>''')
@@ -168,7 +169,9 @@ def render_svg(mode: str, t: dict, m: dict) -> str:
         lx = 24 + col * 282
         ly = 166 + row * 22
         legend.append(
-            f'  <circle cx="{lx + 5}" cy="{ly - 4}" r="4.5" fill="{color}"/>'
+            f'  <circle cx="{lx + 5}" cy="{ly - 4}" r="4.5" fill="{color}">'
+            f'<animate attributeName="opacity" values="0.65;1;0.65" dur="3.6s" begin="{idx * 0.45:.2f}s" repeatCount="indefinite"/>'
+            f'</circle>'
             f'<text x="{lx + 16}" y="{ly}" fill="{t["text"]}" font-family="{FONT_SANS}" font-size="12" font-weight="600">{lang}</text>'
             f'<text x="{lx + 245}" y="{ly}" text-anchor="end" fill="{t["muted"]}" font-family="{FONT_MONO}" font-size="11">{pct:.1f}%</text>'
         )
@@ -179,14 +182,21 @@ def render_svg(mode: str, t: dict, m: dict) -> str:
       <stop offset="0%" stop-color="{t['bg']}"/>
       <stop offset="100%" stop-color="{t['bg_end']}"/>
     </linearGradient>
+    <linearGradient id="barsheen-{mode}" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="{t['sheen']}" stop-opacity="0"/>
+      <stop offset="50%" stop-color="{t['sheen']}" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="{t['sheen']}" stop-opacity="0"/>
+    </linearGradient>
     <clipPath id="bar-clip-{mode}">
       <rect x="{bar_x}" y="0" width="{bar_w}" height="11" rx="5.5"/>
     </clipPath>
   </defs>
 
   <rect x="0.75" y="0.75" width="878.5" height="210.5" rx="14" fill="url(#sbg-{mode})" stroke="{t['border']}" stroke-width="1"/>
-  <rect x="24" y="21" width="18" height="2.5" rx="1.25" fill="{t['accent']}"/>
-  <text x="50" y="26" fill="{t['accent']}" font-family="{FONT_MONO}" font-size="11" font-weight="600" letter-spacing="1.5">GITHUB &#xB7; @{USERNAME.upper()}</text>
+  <circle cx="30" cy="22" r="3" fill="{t['accent']}">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="42" y="26" fill="{t['accent']}" font-family="{FONT_MONO}" font-size="11" font-weight="600" letter-spacing="1.5">GITHUB &#xB7; @{USERNAME.upper()}</text>
   <text x="856" y="26" text-anchor="end" fill="{t['muted']}" font-family="{FONT_MONO}" font-size="10.5">{m['updated']}</text>
 
 {chr(10).join(stat_boxes)}
@@ -195,6 +205,9 @@ def render_svg(mode: str, t: dict, m: dict) -> str:
   <g transform="translate(0, 138)" clip-path="url(#bar-clip-{mode})">
     <rect x="{bar_x}" y="0" width="{bar_w}" height="11" rx="5.5" fill="{t['track']}"/>
 {chr(10).join(segments)}
+    <rect x="-120" y="0" width="120" height="11" fill="url(#barsheen-{mode})">
+      <animate attributeName="x" values="-140;920;920" keyTimes="0;0.45;1" dur="5.8s" repeatCount="indefinite"/>
+    </rect>
   </g>
 {chr(10).join(legend)}
 </svg>
