@@ -22,7 +22,7 @@ I study AI and Intelligent Systems at Horus University in Egypt (GPA 3.78, first
 | **Numerical&nbsp;Lab** | Seven numerical methods in Python, Streamlit, Plotly, and LaTeX. | [Code](https://github.com/AlaaZaitoon/numerical-lab)&nbsp;/&nbsp;[Live](https://hue-numerical-methods.streamlit.app) |
 | **CPU&nbsp;Scheduler** | Five OS scheduling algorithms with Gantt charts (Spring Boot, Docker). | [Code](https://github.com/AlaaZaitoon/cpu-scheduler)&nbsp;/&nbsp;[Live](https://cpu-scheduler-de72.onrender.com/) |
 
-<sub>Also: [ai-foundations](https://github.com/AlaaZaitoon/ai-foundations) (Python, NumPy, Pandas notes) and [flutter-news-app](https://github.com/AlaaZaitoon/flutter-news-app) (ITI Flutter exercise).</sub>
+<sub>Also: [ai-foundations](https://github.com/AlaaZaitoon/ai-foundations) (Python basics mini-projects) and [flutter-news-app](https://github.com/AlaaZaitoon/flutter-news-app) (ITI Flutter UI exercise).</sub>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" /><img src="./assets/divider-dark.svg" width="100%" alt="" /></picture>
 
